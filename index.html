@@ -1,0 +1,1871 @@
+
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>الخطة التشغيلية - مسار صناعة التجربة 1447هـ (نسخة قابلة للتعديل)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+    <style>
+        :root {
+            --primary: #114868;
+            --primary-dark: #0d3852;
+            --primary-light: #1a6b8f;
+            --accent-1: #cfa66d;
+            --accent-2: #e67e22;
+            --accent-3: #e74c3c;
+            --accent-4: #2980b9;
+            --accent-5: #0a7f61;
+            --accent-6: #27ae60;
+            --white: #ffffff;
+            --black: #000000;
+            --gray-light: #f4f4f4;
+            --gray-border: #ecf0f1;
+            --row-alt: #f2f9fa;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #e0f4f7 0%, #b2e5eb 50%, #80d4e0 100%);
+            background-attachment: fixed;
+            direction: rtl;
+            font-weight: 700;
+        }
+
+        .page {
+            width: 210mm;
+            height: 297mm;
+            padding: 15mm 15mm 55mm 15mm;
+            margin: 10mm auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            border-radius: 4px;
+            border: 15px solid var(--primary-dark);
+            page-break-after: always;
+            page-break-inside: avoid;
+            overflow: hidden;
+        }
+
+        .page::before {
+            content: "";
+            position: absolute;
+            top: 10px;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            border: 2px solid var(--primary);
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-weight: 800;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(17, 72, 104, 0.2);
+            z-index: 11;
+            position: relative;
+        }
+
+        .page-title {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--primary-dark);
+            text-align: center;
+            margin: 10px 0 6px 0;
+            line-height: 1.3;
+        }
+
+        .page-subtitle {
+            font-size: 13px;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 8mm;
+            left: 10mm;
+            right: 10mm;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            border-radius: 4px;
+            padding: 10px 12px;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+            font-size: 8px;
+            z-index: 11;
+            text-align: center;
+        }
+
+        .signatures-row {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            margin-bottom: 3px;
+            text-align: center;
+            font-size: 8px;
+            gap: 10px;
+        }
+
+        .signatures-row div {
+            flex: 1;
+            padding: 0 5px;
+            line-height: 1.2;
+        }
+
+        /* TITLE PAGE */
+        .title-page {
+            background: linear-gradient(135deg, #ffffff 0%, #e0f4f7 100%);
+            padding: 0 !important;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            border: 18px solid var(--primary-dark);
+        }
+
+        .cover-border-inner {
+            position: absolute;
+            top: 12px;
+            bottom: 12px;
+            left: 12px;
+            right: 12px;
+            border: 2px solid var(--primary);
+            pointer-events: none;
+            z-index: 9;
+        }
+
+        .cover-header {
+            width: 100%;
+            padding: 35px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            z-index: 1;
+        }
+
+        .school-info {
+            text-align: right;
+        }
+
+        .school-info h4 {
+            font-size: 16px;
+            color: var(--primary-dark);
+            margin-bottom: 4px;
+            font-weight: 900;
+        }
+
+        .school-info p {
+            font-size: 13px;
+            color: #555;
+        }
+
+        .ministry-logo {
+            text-align: left;
+        }
+
+        .cover-main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+            width: 100%;
+        }
+
+        .cover-badge {
+            background: var(--primary);
+            color: white;
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 800;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(17, 72, 104, 0.3);
+        }
+
+        .cover-title-box {
+            text-align: center;
+            margin-bottom: 35px;
+            position: relative;
+            padding: 0 20px;
+        }
+
+        .cover-title-box h1 {
+            font-size: 44px;
+            color: var(--primary-dark);
+            font-weight: 900;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            line-height: 1.2;
+        }
+
+        .cover-title-box .decoration {
+            width: 80px;
+            height: 4px;
+            background: var(--accent-1);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        .cover-details {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(5px);
+            padding: 18px 35px;
+            border-radius: 12px;
+            border: 1px solid rgba(17, 72, 104, 0.2);
+            text-align: center;
+        }
+
+        .cover-details h2 {
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .cover-details h3 {
+            font-size: 16px;
+            color: #666;
+            margin: 0;
+        }
+
+        .cover-footer {
+            width: 100%;
+            padding: 35px 40px;
+            z-index: 1;
+        }
+
+        .cover-signatures {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            gap: 35px;
+        }
+
+        .sig-box {
+            flex: 1;
+            text-align: center;
+            padding: 12px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--primary);
+        }
+
+        .sig-label {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .sig-name {
+            font-size: 16px;
+            color: var(--primary-dark);
+            font-weight: 900;
+        }
+
+        .cover-bottom-bar {
+            width: 100%;
+            background: var(--primary-dark);
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 11px;
+            font-weight: 400;
+        }
+
+        /* MAIN CONTENT */
+        .page-content {
+            flex: 1;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+            background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(224,244,247,0.2) 50%, rgba(255,255,255,0) 100%);
+            border-radius: 2px;
+            padding: 3px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .scrollable-content {
+            flex: 1;
+            overflow: hidden;
+            min-height: 0;
+        }
+
+        /* TABLES */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1.5px solid var(--black);
+            table-layout: fixed;
+            margin-bottom: 6px;
+            font-size: 8.5px;
+            page-break-inside: avoid;
+        }
+
+        th, td {
+            border: 1px solid var(--black);
+            text-align: center;
+            padding: 5px 2px;
+            font-weight: 800;
+            color: var(--black);
+            font-size: 9px;
+            line-height: 1.2;
+            page-break-inside: avoid;
+        }
+
+        thead {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        thead th {
+            padding: 7px 2px;
+            font-size: 10px;
+            font-weight: 900;
+            color: white !important;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: var(--row-alt);
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: white;
+        }
+
+        .section-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 7px 10px;
+            margin: 10px 0 6px 0;
+            border-radius: 3px;
+            font-weight: 900;
+            font-size: 11px;
+            page-break-inside: avoid;
+        }
+
+        .content-box {
+            background: rgba(17, 72, 104, 0.08);
+            border-right: 4px solid var(--primary);
+            padding: 8px;
+            margin: 6px 0;
+            border-radius: 3px;
+            font-size: 9px;
+            line-height: 1.4;
+            page-break-inside: avoid;
+        }
+
+        .content-box strong {
+            color: var(--primary-dark);
+        }
+
+        .separator-page {
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #f0f9fa 0%, #e0f4f7 100%);
+        }
+
+        .separator-title {
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--primary-dark);
+            text-align: center;
+            border: 4px solid var(--primary);
+            padding: 50px 35px;
+            border-radius: 18px;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* ---------------------------------------------------
+           إضافات ميزة التعديل (Editor Features)
+        --------------------------------------------------- */
+        
+        #editor-controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+            display: flex;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            backdrop-filter: blur(5px);
+            border: 2px solid var(--primary-dark);
+        }
+
+        #editor-controls button {
+            padding: 10px 20px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 14px;
+            font-weight: 800;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        #editBtn {
+            background-color: var(--accent-2); /* البرتقالي لتفعيل التعديل */
+        }
+        
+        #editBtn:hover { background-color: #d67118; }
+        
+        #printBtn {
+            background-color: var(--primary); /* الأزرق للطباعة */
+        }
+        
+        #printBtn:hover { background-color: var(--primary-dark); }
+
+        /* تأثيرات الحدود عند تفعيل وضع التعديل */
+        body.editing-active .page-content,
+        body.editing-active .page-title,
+        body.editing-active .page-subtitle,
+        body.editing-active .section-header,
+        body.editing-active .content-box,
+        body.editing-active th,
+        body.editing-active td,
+        body.editing-active .cover-title-box,
+        body.editing-active .cover-details,
+        body.editing-active .separator-title,
+        body.editing-active .page-header span,
+        body.editing-active .school-info,
+        body.editing-active .ministry-logo,
+        body.editing-active .cover-badge,
+        body.editing-active .sig-box,
+        body.editing-active .signatures-row div {
+            outline: 2px dashed rgba(230, 126, 34, 0.6); /* حدود برتقالية متقطعة خفيفة */
+            outline-offset: 2px;
+            transition: outline 0.2s, background-color 0.2s;
+            cursor: text;
+        }
+
+        body.editing-active *:hover {
+            background-color: rgba(230, 126, 34, 0.05); /* تظليل خفيف عند التمرير */
+        }
+
+        body.editing-active *:focus {
+            outline: 3px solid var(--accent-2) !important; /* حدود صلبة عند النقر للتعديل */
+            background-color: rgba(230, 126, 34, 0.1);
+        }
+
+        /* إعدادات الطباعة لضمان ظهور التصميم كما هو على الشاشة */
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color-adjust: exact !important;
+            }
+
+            .no-print { display: none !important; }
+            
+            body.editing-active * { outline: none !important; }
+
+            html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+                background: white;
+            }
+
+            .page {
+                margin: 0;
+                padding: 15mm 15mm 55mm 15mm;
+                box-shadow: none;
+                page-break-after: always;
+                page-break-inside: avoid;
+                width: 210mm;
+                height: 297mm;
+                border-radius: 4px;
+            }
+
+            table, tr, .content-box, .section-header {
+                page-break-inside: avoid;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- لوحة التحكم العائمة (الإضافة الجديدة) -->
+<div id="editor-controls" class="no-print">
+    <button id="editBtn" onclick="toggleEditMode()">✏️ تفعيل وضع التعديل المباشر</button>
+    <button id="printBtn" onclick="window.print()">🖨️ طباعة / حفظ كملف PDF</button>
+</div>
+
+<!-- ============================================ PAGE 1: COVER PAGE ============================================ -->
+<div class="page title-page">
+    <div class="cover-border-inner"></div>
+    
+    <div class="cover-header">
+        <div class="school-info">
+            <h4>المملكة العربية السعودية</h4>
+            <p>وزارة الحج والعمرة</p>
+        </div>
+        <div class="ministry-logo">
+            <p style="font-weight: 900; color: var(--primary-dark);">الإدارة العامة لتحسين التجربة</p>
+        </div>
+    </div>
+
+    <div class="cover-main">
+        <div class="cover-badge">📋 الخطة التشغيلية 📋</div>
+        
+        <div class="cover-title-box">
+            <h1>مسار صناعة التجربة</h1>
+            <div class="decoration"></div>
+            <h1 style="font-size: 32px; margin-top: 10px;">وتعزيز الثقة</h1>
+        </div>
+
+        <div class="cover-details">
+            <h2>موسم الحج 1447 هـ</h2>
+            <h3>فريق السعادة - وزارة الحج والعمرة</h3>
+            <h2 style="margin-top: 12px;">الخطة الشاملة</h2>
+        </div>
+    </div>
+
+    <div class="cover-footer">
+        <div class="cover-signatures">
+            <div class="sig-box">
+                <span class="sig-label">المدير العام</span>
+                <div class="sig-name">الإدارة العامة</div>
+            </div>
+            <div class="sig-box">
+                <span class="sig-label">مسؤول التنفيذ</span>
+                <div class="sig-name">فريق السعادة</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cover-bottom-bar">
+        وزارة الحج والعمرة - الخطة التشغيلية - مسار صناعة التجربة 1447هـ
+    </div>
+</div>
+
+<!-- ============================================ PAGE 2: TABLE OF CONTENTS ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>محتوى الخطة</span>
+        <span>الصفحة 2</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">محتوى الخطة التشغيلية</div>
+            <div class="page-subtitle">دليل الملف الشامل (29 صفحة)</div>
+
+            <div class="section-header">الجزء الأول: الأساسيات (الصفحات 3-7):</div>
+            <table>
+                <thead><tr><th>م</th><th>المحتوى</th><th>الصفحة</th></tr></thead>
+                <tbody>
+                    <tr><td>1</td><td>المقدمة والرؤية الاستراتيجية</td><td>3</td></tr>
+                    <tr><td>2</td><td>الأهداف الإستراتيجية الرئيسية</td><td>4</td></tr>
+                    <tr><td>3</td><td>نظرة الأعمال والمستهدفات</td><td>5</td></tr>
+                    <tr><td>4</td><td>مؤشرات الأداء التشغيلية</td><td>6</td></tr>
+                    <tr><td>5</td><td>الهوية البصرية والألوان</td><td>7</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الجزء الثاني: المعايير الخمسة (الصفحات 8-16):</div>
+            <table>
+                <tbody>
+                    <tr><td>6</td><td>معايير التقييم ومؤشرات القياس</td><td>8</td></tr>
+                    <tr><td>7</td><td>المعيار الأول: صناعة التجربة</td><td>9</td></tr>
+                    <tr><td>8</td><td>المعيار الثاني: المفاهيم الحديثة</td><td>10</td></tr>
+                    <tr><td>9</td><td>المعيار الثالث: حقوق الضيف</td><td>11</td></tr>
+                    <tr><td>10</td><td>المعيار الرابع: التعايش مع الرحلة</td><td>12</td></tr>
+                    <tr><td>11</td><td>المعيار الخامس: إدارة العواطف</td><td>13</td></tr>
+                    <tr><td>12</td><td>آلية العمل الشاملة</td><td>14</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الجزء الثالث: التنفيذ والقياس (الصفحات 17-25):</div>
+            <table>
+                <tbody>
+                    <tr><td>13</td><td>آليات القياس والتقييم</td><td>17</td></tr>
+                    <tr><td>14</td><td>فريق السعادة والموارد</td><td>18</td></tr>
+                    <tr><td>15</td><td>الشراكات والتعاون</td><td>19</td></tr>
+                    <tr><td>16</td><td>الجدول الزمني والمراحل</td><td>20</td></tr>
+                    <tr><td>17</td><td>التحديات والحلول</td><td>21</td></tr>
+                    <tr><td>18</td><td>الخلاصة والتوصيات</td><td>22</td></tr>
+                    <tr><td>19</td><td>الملاحق والمراجع</td><td>23</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الجزء الرابع: الملاحق (الصفحات 26-29):</div>
+            <table>
+                <tbody>
+                    <tr><td>20</td><td>الإحصائيات والبيانات</td><td>26</td></tr>
+                    <tr><td>21</td><td>الابتكارات والمبادرات</td><td>27</td></tr>
+                    <tr><td>22</td><td>التدريب والتطوير</td><td>28</td></tr>
+                    <tr><td>23</td><td>الختام والتوقيع</td><td>29</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ PAGE 3: SEPARATOR - INTRODUCTION ============================================ -->
+<div class="page separator-page">
+    <div class="separator-title">المقدمة والأساسيات</div>
+</div>
+
+<!-- ============================================ PAGE 4: INTRODUCTION ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>المقدمة العامة</span>
+        <span>الصفحة 4</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">المقدمة العامة والرؤية</div>
+            <div class="page-subtitle">الخطة التشغيلية لمسار صناعة التجربة</div>
+
+            <div class="section-header">تعريف الخطة والرؤية الاستراتيجية</div>
+            <div class="content-box">
+                <strong>تمثل هذه الخطة إطاراً شاملاً لتحقيق تجربة متميزة لضيف الرحمن خلال موسم الحج 1447هـ. تركز الخطة على صناعة تجربة إيجابية تفوق التوقعات وتعزز الثقة بين الضيف والجهات المقدمة للخدمات.</strong>
+            </div>
+
+            <div class="section-header">الشراكة مع أصحاب العلاقة</div>
+            <div class="content-box">
+                <strong>تعتمد الخطة على تعاون وثيق مع جميع الشركاء من القطاع الحكومي والخاص والأهلي. يعمل فريق السعادة بالتنسيق الكامل مع شركات تقديم الخدمات لضمان تقديم خدمات متكاملة وموحدة.</strong>
+            </div>
+
+            <div class="section-header">تحقيق تجارب ذات أثر إيجابي</div>
+            <div class="content-box">
+                <strong>تهدف الخطة إلى تحويل التحديات والشكاوى إلى فرص لإسعاد الضيف وكسب رضاه. من خلال التدخل السريع والحلول التعويضية المناسبة، نسعى لترك انطباع إيجابي دائم.</strong>
+            </div>
+
+            <div class="section-header">صناعة رحلة تفوق التوقعات</div>
+            <div class="content-box">
+                <strong>كل تفاعل مع ضيف الرحمن هو فرصة لإضافة قيمة وإسعاده. من خلال الاستماع الفعال والتفاهم العميق لاحتياجاته، نعمل على تقديم تجربة متكاملة تجعله يروي قصة جميلة عند عودته.</strong>
+            </div>
+
+            <div class="section-header">المبادئ الأساسية</div>
+            <table>
+                <thead><tr><th>المبدأ</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>التمحور حول الضيف</td><td>وضع احتياجات ضيف الرحمن في مركز جميع القرارات</td></tr>
+                    <tr><td>التميز والجودة</td><td>تقديم خدمات عالية الجودة تفوق التوقعات</td></tr>
+                    <tr><td>التعاون والشراكة</td><td>العمل بتنسيق كامل مع جميع الشركاء</td></tr>
+                    <tr><td>الابتكار والتطوير</td><td>البحث المستمر عن حلول مبتكرة</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ PAGE 5: STRATEGIC OBJECTIVES ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>الأهداف الإستراتيجية</span>
+        <span>الصفحة 5</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الأهداف الإستراتيجية الرئيسية</div>
+            <div class="page-subtitle">محاور التركيز الأساسية للخطة</div>
+
+            <div class="section-header">الهدف الأول: جعل ضيف الرحمن محور أعمال الوزارة</div>
+            <div class="content-box">
+                <strong>وضع احتياجات وتطلعات ضيف الرحمن في مركز جميع القرارات والعمليات. تطوير فهم عميق لرحلة الضيف وتحدياته والعمل على تقديم حلول مخصصة تعكس هذا الفهم.</strong>
+            </div>
+
+            <div class="section-header">الهدف الثاني: تحقيق التميز في العمل مع الشركاء</div>
+            <div class="content-box">
+                <strong>بناء علاقات قوية مع شركات تقديم الخدمات وتطوير معايير موحدة للجودة والتميز. ضمان التزام جميع الشركاء بمعايير الأداء العالية والخدمة المتميزة.</strong>
+            </div>
+
+            <div class="section-header">الهدف الثالث: قيادة منظومة الحج الشاملة</div>
+            <div class="content-box">
+                <strong>تولي دور قيادي في تطوير وتحسين جميع جوانب منظومة الحج والعمرة. العمل على تحديث الأنظمة والعمليات والتقنيات لتحقيق أفضل النتائج.</strong>
+            </div>
+
+            <div class="section-header">الهدف الرابع: تطوير قدرات الوزارة والموارد البشرية</div>
+            <div class="content-box">
+                <strong>الاستثمار في تطوير الكوادر البشرية وتحديث الأنظمة والتقنيات. بناء فريق متخصص ومدرب على أعلى مستويات الكفاءة والاحترافية.</strong>
+            </div>
+
+            <div class="section-header">مؤشرات النجاح الرئيسية</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>الهدف</th><th>الأداة</th></tr></thead>
+                <tbody>
+                    <tr><td>رضا الضيف</td><td>95% فأكثر</td><td>الاستبيانات والمقابلات</td></tr>
+                    <tr><td>إغلاق التحديات</td><td>90% فأكثر</td><td>نظام إدارة الشكاوى</td></tr>
+                    <tr><td>التزام الشركاء</td><td>100%</td><td>التقارير الدورية</td></tr>
+                    <tr><td>توثيق الأعمال</td><td>100%</td><td>نظام المعلومات</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ PAGE 6: BUSINESS VISION ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>نظرة الأعمال والمستهدفات</span>
+        <span>الصفحة 6</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">نظرة الأعمال والمستهدفات</div>
+            <div class="page-subtitle">المحاور الرئيسية والنتائج المتوقعة</div>
+
+            <div class="section-header">المحور الأول: مركزية المستفيد</div>
+            <div class="content-box">
+                <strong>جعل ضيف الرحمن محور أعمالنا وأولويتنا الأولى. فهم احتياجاته العميقة وتوقعاته وتقديم حلول مخصصة تلبي احتياجاته وتفوق توقعاته.</strong>
+            </div>
+
+            <div class="section-header">المحور الثاني: معايير التميز</div>
+            <div class="content-box">
+                <strong>رفع مستوى معايير تقديم الخدمات والسعي المستمر للتحسين والابتكار. ضمان جودة عالية في كل تفاعل مع الضيف وتقديم خدمات متكاملة.</strong>
+            </div>
+
+            <div class="section-header">المحور الثالث: إدارة العواطف</div>
+            <div class="content-box">
+                <strong>إدارة عواطف ضيف الرحمن برفق وحكمة ورفع مستوى الثقة والرضا. تحويل التحديات إلى فرص للإسعاد وكسب ولاء الضيف.</strong>
+            </div>
+
+            <div class="section-header">المستهدفات الرئيسية للموسم</div>
+            <table>
+                <thead><tr><th>المستهدف</th><th>النسبة</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>إغلاق التحديات</td><td>90%</td><td>معالجة وحل التحديات بنجاح</td></tr>
+                    <tr><td>رضا الضيف</td><td>95%</td><td>تحقيق رضا عالي من الحجاج</td></tr>
+                    <tr><td>التزام الشركاء</td><td>100%</td><td>التزام كامل من جميع الشركاء</td></tr>
+                    <tr><td>توثيق الأعمال</td><td>100%</td><td>توثيق شامل لجميع الأعمال</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">النتائج المتوقعة</div>
+            <div class="content-box">
+                <strong>• تحسن ملحوظ في رضا الحجاج عن الخدمات المقدمة</strong><br/>
+                <strong>• تقليل عدد الشكاوى والتحديات بشكل كبير</strong><br/>
+                <strong>• تحسن الصورة الذهنية للوزارة والمملكة</strong><br/>
+                <strong>• زيادة الثقة والولاء من الحجاج</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ PAGE 7: PERFORMANCE INDICATORS ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>مؤشرات الأداء</span>
+        <span>الصفحة 7</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">مؤشرات الأداء التشغيلية</div>
+            <div class="page-subtitle">المقاييس الرئيسية لقياس النجاح</div>
+
+            <div class="section-header">مؤشرات الأداء الرئيسية (KPIs)</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>الوزن</th><th>الهدف</th><th>الأداة</th></tr></thead>
+                <tbody>
+                    <tr><td>سرعة الاستجابة</td><td>25%</td><td>أقل من 15 دقيقة</td><td>نظام التتبع</td></tr>
+                    <tr><td>جودة المعالجة</td><td>20%</td><td>حل بنسبة 100%</td><td>التقييم الدوري</td></tr>
+                    <tr><td>الوصول للإسعاد</td><td>30%</td><td>تغطية 100%</td><td>الاستبيانات</td></tr>
+                    <tr><td>التأثير الإعلامي</td><td>25%</td><td>نشر يومي</td><td>المتابعة الرقمية</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">مؤشرات الرضا والجودة</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>القياس</th><th>التكرار</th></tr></thead>
+                <tbody>
+                    <tr><td>رضا الضيف العام</td><td>استبيان شامل</td><td>يومي</td></tr>
+                    <tr><td>جودة الخدمات</td><td>تقييم الأداء</td><td>أسبوعي</td></tr>
+                    <tr><td>فعالية الحلول</td><td>متابعة النتائج</td><td>فوري</td></tr>
+                    <tr><td>التأثير الإيجابي</td><td>قياس الأثر</td><td>شهري</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الهوية البصرية والألوان</div>
+            <div class="content-box">
+                <strong>الألوان الأساسية:</strong> أزرق داكن (#114868)، ذهبي (#cfa66d)، أخضر (#0a7f61)، أزرق فاتح (#6ea3c1)<br/>
+                <strong>الرسالة البصرية:</strong> تعكس الثقة والأمان والسعادة والاحترافية
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ PAGE 8: CRITERIA AND INDICATORS ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>معايير التقييم</span>
+        <span>الصفحة 8</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">معايير التقييم ومؤشرات القياس</div>
+            <div class="page-subtitle">المعايير الخمسة الرئيسية</div>
+
+            <div class="section-header">الهدف الرئيسي</div>
+            <div class="content-box">
+                <strong>تقييم شركات مقدمي الخدمة ضمن مسار صناعة التجربة وتعزيز الثقة، يشمل جميع مراحل الرحلة من خلال ضمان رحلة مريحة وآمنة، وتعزيز الثقة بين الحاج ومقدمي الخدمة، وتقديم تجربة متكاملة تلبي احتياجاتهم وتفوق توقعاتهم.</strong>
+            </div>
+
+            <div class="section-header">المعايير الخمسة</div>
+            <table>
+                <thead><tr><th>المعيار</th><th>الوصف</th><th>الوزن</th></tr></thead>
+                <tbody>
+                    <tr><td>المعيار الأول</td><td>صناعة تجربة ضيف الرحمن</td><td>20%</td></tr>
+                    <tr><td>المعيار الثاني</td><td>تبني المفاهيم الحديثة</td><td>15%</td></tr>
+                    <tr><td>المعيار الثالث</td><td>ضمان حقوق الضيف</td><td>20%</td></tr>
+                    <tr><td>المعيار الرابع</td><td>التعايش مع الرحلة</td><td>20%</td></tr>
+                    <tr><td>المعيار الخامس</td><td>إدارة العواطف</td><td>25%</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">آليات التقييم</div>
+            <div class="content-box">
+                <strong>• المراجعة الشاملة للوثائق والسياسات</strong><br/>
+                <strong>• المقابلات المباشرة مع المسؤولين</strong><br/>
+                <strong>• الملاحظة الميدانية المباشرة</strong><br/>
+                <strong>• تحليل البيانات والإحصائيات</strong><br/>
+                <strong>• استطلاع آراء ضيوف الرحمن</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ PAGE 9: SEPARATOR - CRITERIA ============================================ -->
+<div class="page separator-page">
+    <div class="separator-title">المعايير التفصيلية</div>
+</div>
+
+<!-- ============================================ PAGE 10: CRITERION 1 ============================================ -->
+<div class="page">
+    <div class="page-header">
+        <span>المعيار الأول</span>
+        <span>الصفحة 10</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">المعيار الأول: صناعة تجربة ضيف الرحمن</div>
+            <div class="page-subtitle">تبني ثقافة تمحور الخدمة حول الضيف</div>
+
+            <div class="section-header">الهدف</div>
+            <div class="content-box">
+                <strong>قياس مدى النضج في تبني ثقافة تمحور الخدمة حول الضيف. تركز الشركات على فهم عميق لاحتياجات ضيف الرحمن وتقديم حلول مخصصة تعكس هذا الفهم.</strong>
+            </div>
+
+            <div class="section-header">المتطلبات الأساسية</div>
+            <table>
+                <thead><tr><th>المتطلب</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>الهيكل التنظيمي</td><td>وحدة تحسين التجربة وفريق مخصص</td></tr>
+                    <tr><td>الاستراتيجية</td><td>استراتيجية واضحة لتحسين التجربة</td></tr>
+                    <tr><td>رحلة المستفيد</td><td>تحديد جميع نقاط التفاعل</td></tr>
+                    <tr><td>التقييم</td><td>قياس رضا الضيف بشكل مستمر</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">نقاط التقييم</div>
+            <div class="content-box">
+                <strong>• وجود هيكل تنظيمي واضح ومخصص</strong><br/>
+                <strong>• توفر استراتيجية شاملة للتجربة</strong><br/>
+                <strong>• تحديد دقيق لرحلة المستفيد</strong><br/>
+                <strong>• نظام قياس فعال للرضا</strong><br/>
+                <strong>• التحسين المستمر والابتكار</strong>
+            </div>
+
+            <div class="section-header">مؤشرات النجاح</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>الهدف</th></tr></thead>
+                <tbody>
+                    <tr><td>رضا الضيف</td><td>90% فأكثر</td></tr>
+                    <tr><td>تطبيق الاستراتيجية</td><td>100%</td></tr>
+                    <tr><td>التحسين المستمر</td><td>تحسن شهري</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 11: CRITERION 2 -->
+<div class="page">
+    <div class="page-header">
+        <span>المعيار الثاني</span>
+        <span>الصفحة 11</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">المعيار الثاني: تبني المفاهيم الحديثة</div>
+            <div class="page-subtitle">الترسيخ المعرفي والبحث العلمي</div>
+
+            <div class="section-header">الهدف</div>
+            <div class="content-box">
+                <strong>قياس مساهمة الشركة في الإثراء المعرفي المرتبط بفهم ضيف الرحمن. يركز على جمع البيانات والدراسات والمشاركة في الأنشطة المعرفية.</strong>
+            </div>
+
+            <div class="section-header">المتطلبات</div>
+            <table>
+                <thead><tr><th>المتطلب</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>الدراسات</td><td>دراسات نوعية وكمية شاملة</td></tr>
+                    <tr><td>جمع البيانات</td><td>أدوات متقدمة لجمع البيانات</td></tr>
+                    <tr><td>المشاركة</td><td>المشاركة في الندوات والمؤتمرات</td></tr>
+                    <tr><td>النشر</td><td>نشر الأبحاث والنتائج</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الأنشطة المعرفية</div>
+            <div class="content-box">
+                <strong>• إجراء دراسات الخلفيات الثقافية والاجتماعية</strong><br/>
+                <strong>• استخدام الاستبيانات والمقابلات</strong><br/>
+                <strong>• المشاركة في الندوات والمؤتمرات</strong><br/>
+                <strong>• ورش العمل التدريبية</strong><br/>
+                <strong>• نشر الأبحاث والنتائج</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 12: CRITERION 3 -->
+<div class="page">
+    <div class="page-header">
+        <span>المعيار الثالث</span>
+        <span>الصفحة 12</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">المعيار الثالث: ضمان حقوق ضيف الرحمن</div>
+            <div class="page-subtitle">تعزيز الوعي بالحقوق والواجبات</div>
+
+            <div class="section-header">الهدف</div>
+            <div class="content-box">
+                <strong>تعزيز وعي ضيف الرحمن بحقوقه وواجباته، وضمان وصول ميثاق الحقوق إليه بوضوح وسهولة. يشمل إعداد الوثائق والنشر الميداني والرقمي والقياس.</strong>
+            </div>
+
+            <div class="section-header">المتطلبات الأساسية</div>
+            <table>
+                <thead><tr><th>المتطلب</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>إعداد الوثائق</td><td>دليل وبوسترات الحقوق</td></tr>
+                    <tr><td>النشر الميداني</td><td>التوزيع في المداخل والمنافذ</td></tr>
+                    <tr><td>النشر الرقمي</td><td>القنوات الرقمية والتواصل</td></tr>
+                    <tr><td>القياس</td><td>قياس التفاعل والتحقق</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">آليات التنفيذ</div>
+            <div class="content-box">
+                <strong>• إعداد دليل شامل لحقوق الضيف</strong><br/>
+                <strong>• تصميم بوسترات جذابة وواضحة</strong><br/>
+                <strong>• ترجمة للغات المختلفة</strong><br/>
+                <strong>• النشر الميداني في جميع المواقع</strong><br/>
+                <strong>• النشر الرقمي على جميع المنصات</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 13: CRITERION 4 -->
+<div class="page">
+    <div class="page-header">
+        <span>المعيار الرابع</span>
+        <span>الصفحة 13</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">المعيار الرابع: التعايش مع رحلة الضيف</div>
+            <div class="page-subtitle">الرصد المباشر والتدخل الفعال</div>
+
+            <div class="section-header">الهدف</div>
+            <div class="content-box">
+                <strong>قياس مدى التواجد الفعال بالقرب من الضيف في كافة محطات رحلته. يركز على توثيق دقيق وتحليل نقاط التحديات وتقديم توصيات عملية.</strong>
+            </div>
+
+            <div class="section-header">منهجية الرصد</div>
+            <table>
+                <thead><tr><th>المرحلة</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>الرصد المباشر</td><td>مراقبة مباشرة لنقاط الاتصال</td></tr>
+                    <tr><td>التقارير الدورية</td><td>توثيق الملاحظات والتحديات</td></tr>
+                    <tr><td>التوصيات</td><td>توصيات عملية قابلة للتنفيذ</td></tr>
+                    <tr><td>قياس الأثر</td><td>قياس تأثير التحسينات</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">نقاط الألم المراقبة</div>
+            <div class="content-box">
+                <strong>• الزحام في المشاعر والمواقع</strong><br/>
+                <strong>• جودة الإقامة والخدمات</strong><br/>
+                <strong>• توفر الخدمات الأساسية</strong><br/>
+                <strong>• التواصل الفعال مع الضيف</strong><br/>
+                <strong>• معالجة الشكاوى السريعة</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 14: CRITERION 5 -->
+<div class="page">
+    <div class="page-header">
+        <span>المعيار الخامس</span>
+        <span>الصفحة 14</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">المعيار الخامس: إدارة العواطف والسعادة</div>
+            <div class="page-subtitle">برنامج قياس التجربة وإدارة العواطف</div>
+
+            <div class="section-header">الهدف</div>
+            <div class="content-box">
+                <strong>تحقيق سعادة ضيف الرحمن من خلال توفير تجربة إيجابية تفوق التوقعات. يركز على إدارة العواطف بحكمة وتقديم حلول تعويضية مناسبة.</strong>
+            </div>
+
+            <div class="section-header">خطوات فريق السعادة الخمس</div>
+            <table>
+                <thead><tr><th>الخطوة</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>الاستماع والتصاص</td><td>الاستماع الفعال لشكوى الضيف</td></tr>
+                    <tr><td>شكر العميل</td><td>شكره على صبره وتفهمه</td></tr>
+                    <tr><td>تقديم الهدية</td><td>تقديم هدية أو تعويض مناسب</td></tr>
+                    <tr><td>التأكد من الرضا</td><td>التحقق من رضا العميل</td></tr>
+                    <tr><td>التحليل والتوثيق</td><td>تحليل التجربة وتوثيقها</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">القيم الحضارية</div>
+            <div class="content-box">
+                <strong>• المساواة: تقديم الخدمة دون تمييز</strong><br/>
+                <strong>• الأخوة: التعامل برحمة وحنان</strong><br/>
+                <strong>• الإحسان: اتقان العمل</strong><br/>
+                <strong>• الجودة: الموده والاحترام</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 15: IMPLEMENTATION MECHANISM -->
+<div class="page">
+    <div class="page-header">
+        <span>آلية العمل الشاملة</span>
+        <span>الصفحة 15</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">آلية العمل الشاملة</div>
+            <div class="page-subtitle">ستة خطوات متسلسلة للتنفيذ</div>
+
+            <div class="section-header">الخطوات الستة</div>
+            <table>
+                <thead><tr><th>الخطوة</th><th>الوصف</th><th>المسؤول</th></tr></thead>
+                <tbody>
+                    <tr><td>1. التقاط الأصوات</td><td>استقبال شكاوى الضيف</td><td>فريق الاستقبال</td></tr>
+                    <tr><td>2. التصنيف والاختيار</td><td>تصنيف الحالات حسب الأولوية</td><td>فريق التقييم</td></tr>
+                    <tr><td>3. التخطيط والاستعداد</td><td>إعداد الخطط التشغيلية</td><td>فريق التخطيط</td></tr>
+                    <tr><td>4. الذهاب للميدان</td><td>التفاعل المباشر مع الضيف</td><td>فريق السعادة</td></tr>
+                    <tr><td>5. إسعاد الضيف</td><td>تقديم الهدايا والحلول</td><td>فريق الإسعاد</td></tr>
+                    <tr><td>6. قياس الأثر</td><td>قياس الأثر والتحقق من الرضا</td><td>فريق التقييم</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">المسارات الرئيسية</div>
+            <div class="content-box">
+                <strong>مسار التدخل السريع:</strong> للحالات العاجلة والحرجة<br/>
+                <strong>مسار جولات الإسعاد:</strong> للفعاليات والمبادرات الميدانية
+            </div>
+
+            <div class="section-header">المخرجات المتوقعة</div>
+            <div class="content-box">
+                <strong>• حل فوري للمشاكل العاجلة</strong><br/>
+                <strong>• رضا عالي من الضيف</strong><br/>
+                <strong>• توثيق شامل للعمليات</strong><br/>
+                <strong>• تحسن مستمر في الأداء</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 16: SEPARATOR - IMPLEMENTATION -->
+<div class="page separator-page">
+    <div class="separator-title">التنفيذ والقياس</div>
+</div>
+
+<!-- PAGE 17: MEASUREMENT MECHANISMS -->
+<div class="page">
+    <div class="page-header">
+        <span>آليات القياس</span>
+        <span>الصفحة 17</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">آليات القياس والتقييم</div>
+            <div class="page-subtitle">المؤشرات الكمية والنوعية</div>
+
+            <div class="section-header">المؤشرات الكمية</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>الهدف</th><th>التكرار</th></tr></thead>
+                <tbody>
+                    <tr><td>عدد الشكاوى المستقبلة</td><td>توثيق شامل</td><td>يومي</td></tr>
+                    <tr><td>نسبة الإغلاق اللحظي</td><td>90% فأكثر</td><td>يومي</td></tr>
+                    <tr><td>متوسط وقت الاستجابة</td><td>أقل من 15 دقيقة</td><td>يومي</td></tr>
+                    <tr><td>عدد الهدايا الموزعة</td><td>تغطية كاملة</td><td>يومي</td></tr>
+                    <tr><td>عدد جولات الإسعاد</td><td>جولات منتظمة</td><td>أسبوعي</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">المؤشرات النوعية</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>الأداة</th><th>التكرار</th></tr></thead>
+                <tbody>
+                    <tr><td>رضا ضيف الرحمن</td><td>الاستبيانات</td><td>يومي</td></tr>
+                    <tr><td>جودة الحلول</td><td>التقييم الدوري</td><td>أسبوعي</td></tr>
+                    <tr><td>فعالية التواصل</td><td>المقابلات</td><td>أسبوعي</td></tr>
+                    <tr><td>التأثير الإيجابي</td><td>الملاحظة</td><td>شهري</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">أدوات القياس</div>
+            <div class="content-box">
+                <strong>• الاستبيانات الإلكترونية والورقية</strong><br/>
+                <strong>• التقارير الدورية والشاملة</strong><br/>
+                <strong>• المقابلات المباشرة والهاتفية</strong><br/>
+                <strong>• الملاحظة الميدانية المنتظمة</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 18: TEAM AND RESOURCES -->
+<div class="page">
+    <div class="page-header">
+        <span>فريق السعادة</span>
+        <span>الصفحة 18</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">فريق السعادة والموارد البشرية</div>
+            <div class="page-subtitle">المواصفات والمهارات المطلوبة</div>
+
+            <div class="section-header">مواصفات أعضاء الفريق</div>
+            <table>
+                <thead><tr><th>المجال</th><th>المتطلبات</th></tr></thead>
+                <tbody>
+                    <tr><td>المهارات الأساسية</td><td>الاستماع الفعال، التعاطف، حل المشاكل</td></tr>
+                    <tr><td>الخصائص الشخصية</td><td>الصبر، الإيجابية، الالتزام</td></tr>
+                    <tr><td>المعرفة</td><td>فهم عميق لخدمات الحج</td></tr>
+                    <tr><td>اللغات</td><td>اللغة العربية وإجادة لغات أخرى</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">برنامج التدريب والتطوير</div>
+            <div class="content-box">
+                <strong>• ورش تدريبية مكثفة قبل الموسم</strong><br/>
+                <strong>• تطوير مستمر خلال الموسم</strong><br/>
+                <strong>• تبادل الخبرات والدروس المستفادة</strong><br/>
+                <strong>• التقييم الدوري للأداء</strong>
+            </div>
+
+            <div class="section-header">الموارد والدعم</div>
+            <table>
+                <thead><tr><th>نوع الموارد</th><th>الوصف</th></tr></thead>
+                <tbody>
+                    <tr><td>الهدايا والعوض</td><td>مخزون كافي من الهدايا المناسبة</td></tr>
+                    <tr><td>الأدوات التقنية</td><td>أجهزة وتطبيقات حديثة</td></tr>
+                    <tr><td>الدعم الإداري</td><td>إدارة فعالة وتنسيق سلس</td></tr>
+                    <tr><td>الحوافز والتقدير</td><td>نظام حوافز عادل ومحفز</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 19: PARTNERSHIPS -->
+<div class="page">
+    <div class="page-header">
+        <span>الشراكات والتعاون</span>
+        <span>الصفحة 19</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الشراكات والتعاون</div>
+            <div class="page-subtitle">التعاون مع الجهات الحكومية والخاصة</div>
+
+            <div class="section-header">الشركاء الحكوميون</div>
+            <table>
+                <thead><tr><th>الجهة</th><th>الدور</th></tr></thead>
+                <tbody>
+                    <tr><td>وزارة الداخلية</td><td>الأمن والسلامة</td></tr>
+                    <tr><td>وزارة الصحة</td><td>الخدمات الصحية</td></tr>
+                    <tr><td>وزارة النقل</td><td>النقل والمواصلات</td></tr>
+                    <tr><td>الأمانات والبلديات</td><td>الخدمات البلدية</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الشركاء الخاصون</div>
+            <table>
+                <thead><tr><th>القطاع</th><th>الخدمات</th></tr></thead>
+                <tbody>
+                    <tr><td>الفنادق والإقامة</td><td>توفير أماكن إقامة مريحة</td></tr>
+                    <tr><td>النقل والمواصلات</td><td>خدمات النقل والتوصيل</td></tr>
+                    <tr><td>الطعام والمشروبات</td><td>توفير الطعام والشراب</td></tr>
+                    <tr><td>الاتصالات والتقنية</td><td>الخدمات الرقمية والاتصالات</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">آليات التنسيق</div>
+            <div class="content-box">
+                <strong>• اجتماعات دورية أسبوعية وشهرية</strong><br/>
+                <strong>• نظام موحد لتبادل المعلومات</strong><br/>
+                <strong>• برامج تدريبية مشتركة</strong><br/>
+                <strong>• مراجعة دورية للأداء والنتائج</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 20: TIMELINE AND PHASES -->
+<div class="page">
+    <div class="page-header">
+        <span>الجدول الزمني</span>
+        <span>الصفحة 20</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الجدول الزمني والمراحل</div>
+            <div class="page-subtitle">مراحل التنفيذ والتطبيق</div>
+
+            <div class="section-header">مراحل التنفيذ الرئيسية</div>
+            <table>
+                <thead><tr><th>المرحلة</th><th>الوصف</th><th>المدة</th></tr></thead>
+                <tbody>
+                    <tr><td>المرحلة الأولى</td><td>التحضير والتجهيز والتدريب</td><td>الشهر الأول</td></tr>
+                    <tr><td>المرحلة الثانية</td><td>الإطلاق التجريبي والاختبار</td><td>الشهر الثاني</td></tr>
+                    <tr><td>المرحلة الثالثة</td><td>التطبيق الكامل على جميع الحجاج</td><td>الشهر الثالث</td></tr>
+                    <tr><td>المرحلة الرابعة</td><td>المتابعة والتحسين المستمر</td><td>المرحلة الأخيرة</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">المؤشرات الرئيسية</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>الهدف</th></tr></thead>
+                <tbody>
+                    <tr><td>نسبة التغطية</td><td>100%</td></tr>
+                    <tr><td>سرعة الاستجابة</td><td>أقل من 15 دقيقة</td></tr>
+                    <tr><td>رضا الضيف</td><td>95% فأكثر</td></tr>
+                    <tr><td>إغلاق التحديات</td><td>90% فأكثر</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الموارد المطلوبة</div>
+            <div class="content-box">
+                <strong>• الموارد البشرية: فريق متخصص ومدرب</strong><br/>
+                <strong>• الموارد المالية: ميزانية كافية</strong><br/>
+                <strong>• الأدوات التقنية: أنظمة حديثة</strong><br/>
+                <strong>• الهدايا والعوض: مخزون كافي</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 21: CHALLENGES AND SOLUTIONS -->
+<div class="page">
+    <div class="page-header">
+        <span>التحديات والحلول</span>
+        <span>الصفحة 21</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">التحديات المتوقعة والحلول</div>
+            <div class="page-subtitle">الاستعداد والمواجهة</div>
+
+            <div class="section-header">التحديات الرئيسية</div>
+            <table>
+                <thead><tr><th>التحدي</th><th>الحل المقترح</th></tr></thead>
+                <tbody>
+                    <tr><td>الزحام والازدحام</td><td>تنظيم جولات منظمة وتوزيع استراتيجي</td></tr>
+                    <tr><td>تنوع اللغات والثقافات</td><td>توفير مترجمين وتدريب على الحساسية الثقافية</td></tr>
+                    <tr><td>الموارد المحدودة</td><td>التخطيط الفعال والأولويات الواضحة</td></tr>
+                    <tr><td>التنسيق بين الجهات</td><td>آليات تنسيق واضحة واجتماعات دورية</td></tr>
+                    <tr><td>القياس والتقييم</td><td>نظام معلومات متكامل وتقارير دورية</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الخطط البديلة</div>
+            <div class="content-box">
+                <strong>• خطط طوارئ للحالات الطارئة</strong><br/>
+                <strong>• فريق احتياطي للتغطية الكاملة</strong><br/>
+                <strong>• نظام بديل للتقنيات</strong><br/>
+                <strong>• مخزون إضافي من الموارد</strong>
+            </div>
+
+            <div class="section-header">الدروس المستفادة</div>
+            <div class="content-box">
+                <strong>• الاستفادة من التجارب السابقة</strong><br/>
+                <strong>• التحسين المستمر بناءً على الملاحظات</strong><br/>
+                <strong>• توثيق الدروس والنتائج</strong><br/>
+                <strong>• نقل المعرفة والخبرات</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 22: SUMMARY AND RECOMMENDATIONS -->
+<div class="page">
+    <div class="page-header">
+        <span>الخلاصة والتوصيات</span>
+        <span>الصفحة 22</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الخلاصة والتوصيات</div>
+            <div class="page-subtitle">النتائج والتوجهات المستقبلية</div>
+
+            <div class="section-header">الرؤية المستقبلية</div>
+            <div class="content-box">
+                <strong>تسعى هذه الخطة إلى تحويل تجربة الحج إلى رحلة لا تُنسى مليئة بالذكريات الجميلة والمشاعر الإيجابية. من خلال التركيز على ضيف الرحمن وإدارة عواطفه بحكمة، نسهم في تحقيق رسالة وزارة الحج والعمرة.</strong>
+            </div>
+
+            <div class="section-header">التوصيات الرئيسية</div>
+            <table>
+                <thead><tr><th>التوصية</th><th>الأهمية</th></tr></thead>
+                <tbody>
+                    <tr><td>الالتزام الكامل بتطبيق الخطة</td><td>حرجة</td></tr>
+                    <tr><td>توفير الموارد اللازمة</td><td>حرجة</td></tr>
+                    <tr><td>التدريب المستمر للفريق</td><td>عالية</td></tr>
+                    <tr><td>المراجعة والتحسين الدوري</td><td>عالية</td></tr>
+                    <tr><td>التعاون والتنسيق الفعال</td><td>عالية</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">النتائج المتوقعة</div>
+            <div class="content-box">
+                <strong>• رضا عالي من الحجاج عن الخدمات</strong><br/>
+                <strong>• تقليل الشكاوى والتحديات بشكل كبير</strong><br/>
+                <strong>• تحسن الصورة الذهنية للوزارة</strong><br/>
+                <strong>• زيادة الثقة والولاء من الحجاج</strong><br/>
+                <strong>• نجاح الموسم بشكل عام</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 23: APPENDICES -->
+<div class="page">
+    <div class="page-header">
+        <span>الملاحق والمراجع</span>
+        <span>الصفحة 23</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الملاحق والمراجع</div>
+            <div class="page-subtitle">الوثائق الداعمة والمصادر</div>
+
+            <div class="section-header">الملحق الأول: النماذج والقوالب</div>
+            <table>
+                <thead><tr><th>النموذج</th><th>الاستخدام</th></tr></thead>
+                <tbody>
+                    <tr><td>نموذج تقرير الشكوى</td><td>توثيق الشكاوى والمشاكل</td></tr>
+                    <tr><td>استبيان رضا الضيف</td><td>قياس رضا الحجاج</td></tr>
+                    <tr><td>نموذج الهدية والعوض</td><td>توثيق الهدايا الموزعة</td></tr>
+                    <tr><td>تقرير الأداء الدوري</td><td>تقييم الأداء الشهري</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الملحق الثاني: الأنظمة والسياسات</div>
+            <div class="content-box">
+                <strong>• نظام إدارة الشكاوى والتحديات</strong><br/>
+                <strong>• سياسة الهدايا والعوض المادي</strong><br/>
+                <strong>• قواعد السلوك المهني لفريق السعادة</strong><br/>
+                <strong>• معايير الجودة والأداء</strong>
+            </div>
+
+            <div class="section-header">الملحق الثالث: المراجع والمصادر</div>
+            <div class="content-box">
+                <strong>• الأنظمة واللوائح الحكومية</strong><br/>
+                <strong>• أفضل الممارسات العالمية</strong><br/>
+                <strong>• الدراسات والأبحاث ذات الصلة</strong><br/>
+                <strong>• التقارير والإحصائيات السابقة</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 24: SEPARATOR - ANNEXES -->
+<div class="page separator-page">
+    <div class="separator-title">الملاحق والإحصائيات</div>
+</div>
+
+<!-- PAGE 25: STATISTICS AND DATA -->
+<div class="page">
+    <div class="page-header">
+        <span>الإحصائيات والبيانات</span>
+        <span>الصفحة 25</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الإحصائيات والبيانات</div>
+            <div class="page-subtitle">البيانات الإحصائية الشاملة</div>
+
+            <div class="section-header">بيانات الموسم السابق</div>
+            <table>
+                <thead><tr><th>المؤشر</th><th>العدد</th><th>النسبة</th></tr></thead>
+                <tbody>
+                    <tr><td>عدد الحجاج</td><td>1,000,000+</td><td>100%</td></tr>
+                    <tr><td>الشكاوى المستقبلة</td><td>5,000+</td><td>0.5%</td></tr>
+                    <tr><td>الشكاوى المحلولة</td><td>4,500+</td><td>90%</td></tr>
+                    <tr><td>رضا الحجاج</td><td>-</td><td>85%</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">المستهدفات للموسم الحالي</div>
+            <table>
+                <thead><tr><th>المستهدف</th><th>الرقم</th><th>النسبة</th></tr></thead>
+                <tbody>
+                    <tr><td>تحسن الرضا</td><td>-</td><td>95%</td></tr>
+                    <tr><td>إغلاق الشكاوى</td><td>-</td><td>90%</td></tr>
+                    <tr><td>تقليل الشكاوى</td><td>-</td><td>30%</td></tr>
+                    <tr><td>توثيق الأعمال</td><td>-</td><td>100%</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">التوزيع الجغرافي</div>
+            <div class="content-box">
+                <strong>• المشاعر المقدسة: 40% من الجهود</strong><br/>
+                <strong>• مدينة مكة: 30% من الجهود</strong><br/>
+                <strong>• مدينة المدينة: 20% من الجهود</strong><br/>
+                <strong>• المناطق الأخرى: 10% من الجهود</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 26: INNOVATIONS AND INITIATIVES -->
+<div class="page">
+    <div class="page-header">
+        <span>الابتكارات والمبادرات</span>
+        <span>الصفحة 26</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">الابتكارات والمبادرات</div>
+            <div class="page-subtitle">حلول مبتكرة وفعاليات ميدانية</div>
+
+            <div class="section-header">المبادرات الرئيسية</div>
+            <table>
+                <thead><tr><th>المبادرة</th><th>الوصف</th><th>الهدف</th></tr></thead>
+                <tbody>
+                    <tr><td>جولات الإسعاد</td><td>جولات ميدانية منتظمة</td><td>إسعاد الحجاج</td></tr>
+                    <tr><td>برنامج الهدايا</td><td>توزيع هدايا تذكارية</td><td>ترك انطباع إيجابي</td></tr>
+                    <tr><td>خدمة الاستقبال</td><td>استقبال حار وودود</td><td>كسب الثقة</td></tr>
+                    <tr><td>التواصل الفعال</td><td>تواصل مستمر مع الحجاج</td><td>فهم الاحتياجات</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الحلول التقنية</div>
+            <div class="content-box">
+                <strong>• تطبيق جوال للشكاوى والطلبات</strong><br/>
+                <strong>• نظام تتبع الحالات الفوري</strong><br/>
+                <strong>• منصة رقمية للاستبيانات</strong><br/>
+                <strong>• لوحات معلومات ذكية</strong>
+            </div>
+
+            <div class="section-header">الفعاليات الخاصة</div>
+            <div class="content-box">
+                <strong>• حفلات استقبال للحجاج</strong><br/>
+                <strong>• برامج ثقافية وترفيهية</strong><br/>
+                <strong>• ورش عمل تدريبية</strong><br/>
+                <strong>• حملات توعوية شاملة</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 27: TRAINING AND DEVELOPMENT -->
+<div class="page">
+    <div class="page-header">
+        <span>التدريب والتطوير</span>
+        <span>الصفحة 27</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">التدريب والتطوير</div>
+            <div class="page-subtitle">برامج تطوير الموارد البشرية</div>
+
+            <div class="section-header">برامج التدريب</div>
+            <table>
+                <thead><tr><th>البرنامج</th><th>المدة</th><th>الهدف</th></tr></thead>
+                <tbody>
+                    <tr><td>التدريب الأساسي</td><td>أسبوع</td><td>تأهيل الفريق الجديد</td></tr>
+                    <tr><td>تدريب متقدم</td><td>أسبوعين</td><td>تطوير المهارات</td></tr>
+                    <tr><td>ورش عمل تخصصية</td><td>يومين</td><td>تطوير مهارات محددة</td></tr>
+                    <tr><td>تدريب مستمر</td><td>شهري</td><td>التحديث والتطوير</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">محاور التدريب</div>
+            <div class="content-box">
+                <strong>• مهارات التواصل والاستماع الفعال</strong><br/>
+                <strong>• إدارة العواطف والتعامل مع الأزمات</strong><br/>
+                <strong>• معرفة خدمات الحج والعمرة</strong><br/>
+                <strong>• الحساسية الثقافية واللغات</strong>
+            </div>
+
+            <div class="section-header">التطوير المستمر</div>
+            <table>
+                <thead><tr><th>النشاط</th><th>التكرار</th></tr></thead>
+                <tbody>
+                    <tr><td>اجتماعات تقييم الأداء</td><td>أسبوعي</td></tr>
+                    <tr><td>جلسات تبادل الخبرات</td><td>أسبوعي</td></tr>
+                    <tr><td>ورش عمل تطويرية</td><td>شهري</td></tr>
+                    <tr><td>دورات تدريبية متخصصة</td><td>حسب الحاجة</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 28: EXPANSION AND FUTURE -->
+<div class="page">
+    <div class="page-header">
+        <span>التوسع والمستقبل</span>
+        <span>الصفحة 28</span>
+    </div>
+
+    <div class="page-content">
+        <div class="scrollable-content">
+            <div class="page-title">التوسع والتطبيق المستقبلي</div>
+            <div class="page-subtitle">خطط التطوير والتوسع</div>
+
+            <div class="section-header">الرؤية المستقبلية</div>
+            <div class="content-box">
+                <strong>تطوير الخطة بشكل مستمر وتطبيقها على نطاق أوسع في المواسم القادمة. العمل على تحسين جميع جوانب التجربة وتقديم خدمات متميزة بشكل دائم.</strong>
+            </div>
+
+            <div class="section-header">خطط التوسع</div>
+            <table>
+                <thead><tr><th>المجال</th><th>الخطة</th></tr></thead>
+                <tbody>
+                    <tr><td>التغطية الجغرافية</td><td>توسيع الخدمات لجميع المناطق</td></tr>
+                    <tr><td>الموارد البشرية</td><td>زيادة عدد الفريق والتدريب</td></tr>
+                    <tr><td>التقنية</td><td>تطوير أنظمة وتطبيقات حديثة</td></tr>
+                    <tr><td>الشراكات</td><td>توسيع نطاق الشراكات والتعاون</td></tr>
+                </tbody>
+            </table>
+
+            <div class="section-header">الأهداف طويلة الأجل</div>
+            <div class="content-box">
+                <strong>• تحقيق رضا 100% من الحجاج</strong><br/>
+                <strong>• إغلاق 100% من الشكاوى والتحديات</strong><br/>
+                <strong>• بناء سمعة عالمية للخدمات</strong><br/>
+                <strong>• تصدير الخبرات والنماذج عالمياً</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="signatures-row">
+            <div>المدير العام: الإدارة العامة</div>
+            <div>التاريخ: ___________</div>
+            <div>التوقيع: ___________</div>
+        </div>
+    </div>
+</div>
+
+<!-- PAGE 29: FINAL PAGE - CLOSURE -->
+<div class="page title-page">
+    <div class="cover-border-inner"></div>
+    
+    <div class="cover-main">
+        <div style="text-align: center; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 1;">
+            <div style="font-size: 48px; color: var(--primary-dark); font-weight: 900; margin-bottom: 30px;">
+                وثيقة الختام
+            </div>
+            
+            <div style="background: rgba(255, 255, 255, 0.9); padding: 40px; border-radius: 12px; border: 2px solid var(--primary); max-width: 500px; text-align: center; margin-bottom: 30px;">
+                <p style="font-size: 18px; color: var(--primary-dark); font-weight: 800; margin-bottom: 15px;">
+                    الخطة التشغيلية
+                </p>
+                <p style="font-size: 16px; color: #666; margin-bottom: 20px; line-height: 1.6;">
+                    مسار صناعة التجربة وتعزيز الثقة لموسم الحج 1447هـ
+                </p>
+                <p style="font-size: 14px; color: var(--primary); font-style: italic; line-height: 1.8;">
+                    "ونسأل الله التوفيق والسداد، وأن يجعل أعمالنا خالصة لوجهه الكريم، وأن يحفظ ضيوف الرحمن بحفظه وعنايته."
+                </p>
+            </div>
+
+            <div style="text-align: center; font-size: 12px; color: #999; line-height: 1.8;">
+                <p><strong>التاريخ:</strong> 1447 / 09 / 01 هـ</p>
+                <p><strong>الجهة:</strong> وزارة الحج والعمرة</p>
+                <p><strong>الإدارة:</strong> الإدارة العامة لتحسين تجربة المستفيدين</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cover-bottom-bar">
+        جميع الحقوق محفوظة © وزارة الحج والعمرة 1447هـ - وثيقة سرية للاستخدام الداخلي فقط
+    </div>
+</div>
+
+<!-- سكريبت تفعيل ميزة التعديل المباشر -->
+<script>
+    let isEditing = false;
+
+    function toggleEditMode() {
+        isEditing = !isEditing;
+        const btn = document.getElementById('editBtn');
+        
+        // إعطاء جميع الصفحات خاصية قابلة للتعديل
+        const pages = document.querySelectorAll('.page');
+
+        if (isEditing) {
+            document.body.classList.add('editing-active');
+            pages.forEach(page => page.setAttribute('contenteditable', 'true'));
+            
+            btn.innerHTML = '💾 إيقاف وحفظ التعديلات مؤقتاً';
+            btn.style.backgroundColor = 'var(--accent-6)'; // لون أخضر للتأكيد
+        } else {
+            document.body.classList.remove('editing-active');
+            pages.forEach(page => page.setAttribute('contenteditable', 'false'));
+            
+            btn.innerHTML = '✏️ تفعيل وضع التعديل المباشر';
+            btn.style.backgroundColor = 'var(--accent-2)'; // العودة للون البرتقالي
+        }
+    }
+</script>
+
+</body>
+</html>
+
+
